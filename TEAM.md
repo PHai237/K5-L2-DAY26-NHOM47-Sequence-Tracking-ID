@@ -15,8 +15,8 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 | --: | ------ | ---- | ----- | ------ | ------------ | ------- |
 | 1 | Phạm Hải | 2A202604047 | | PHai237 | 0–4 | Trưởng nhóm |
 | 2 | Phạm Văn Dương | 2A202603332 | | pvd2201 | 4–9 | Giữ guideline |
-| 3 | Lê Trần Phi Hùng | 2A202603353 | | hung-1503 | 9–15 | Giữ sổ ID |
-| 4 | Nguyễn Nhật Hạ | 2A202603325 | | hanguyen1406 | 15–24 | QC (kiêm viết báo cáo và kiểm hướng/kích thước) |
+| 3 | Nguyễn Nhật Hạ | 2A202603325 | | hanguyen1406 | 9–15 | QC (kiêm viết báo cáo và kiểm hướng/kích thước) |
+| 4 | Lê Trần Phi Hùng | 2A202603353 | | hung-1503 | 15–24 | Giữ sổ ID |
 
 Email chưa được cung cấp; mỗi thành viên tự bổ sung email của mình.
 
@@ -24,16 +24,32 @@ Email chưa được cung cấp; mỗi thành viên tự bổ sung email của m
 
 ## Cá nhân
 
-Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
+Mỗi thành viên tạo một báo cáo riêng trong `report/team/`, tên tệp dạng `MSSV_HoTen.md` (ví dụ `report/team/2A202603332_PhamVanDuong.md`).
 
-```text
-report/team/<MSSV>_<HoTen>.md
-```
+### Phạm Hải-2A202604047
 
-Ví dụ: `report/team/20241234_NguyenVanAn.md`.
+- **STT & khúc phụ trách:** STT 1, frame 0–4.
+- **Vai trò & phần việc cụ thể:** Trưởng nhóm.
+- **Báo cáo cá nhân:** `report/team/2A202604047_PhamHai.md`
+- **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
 
-### <HoVaTen>-<MSSV>
+### Phạm Văn Dương-2A202603332
 
-- **STT & khúc phụ trách:** ...
-- **Vai trò & phần việc cụ thể:** ...
-- **Bằng chứng:** `nop_bai/p1/goc/<số>.json`, `nop_bai/p2/goc/<số>.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+- **STT & khúc phụ trách:** STT 2, frame 4–9.
+- **Vai trò & phần việc cụ thể:** Giữ guideline (`QUYET_DINH.md`).
+- **Báo cáo cá nhân:** `report/team/2A202603332_PhamVanDuong.md`
+- **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### Nguyễn Nhật Hạ-2A202603325
+
+- **STT & khúc phụ trách:** STT 3, frame 9–15.
+- **Vai trò & phần việc cụ thể:** QC (`KIEM_CHEO.md`), kiêm viết báo cáo và kiểm hướng/kích thước.
+- **Báo cáo cá nhân:** `report/team/2A202603325_NguyenNhatHa.md`
+- **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### Lê Trần Phi Hùng-2A202603353
+
+- **STT & khúc phụ trách:** STT 4, frame 15–24.
+- **Vai trò & phần việc cụ thể:** Giữ sổ ID (`SO_ID.csv`).
+- **Báo cáo cá nhân:** `report/team/2A202603353_LeTranPhiHung.md`
+- **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
